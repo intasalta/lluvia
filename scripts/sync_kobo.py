@@ -118,36 +118,100 @@ def fetch_kobo_submissions(
                 time.sleep(wait)
         raise RuntimeError(f"No se pudo conectar con Kobo tras {max_retries} intentos: {last_err}")
 
-    params: dict[str, str] = {"limit": str(page_size)}
+    params: dict[str, str] = {"limit": str(page_size), "start": "0"}
     if fields:
         params["fields"] = json.dumps(fields, separators=(",", ":"))
 
     url = _append_query_params(base_url, params)
     all_items: list[dict[str, Any]] = []
+    seen_ids: set[Any] = set()
+    start = 0
+    page_num = 0
+    max_pages = 300  # salvaguarda anti-bucle infinito
 
-    while url:
+    while url and page_num < max_pages:
+        page_num += 1
         try:
             payload = _get_json(url)
         except ValueError:
             print("[AVISO] El servidor rechazó el parámetro 'fields'; reintentando sin filtro de campos.")
             fields = None
-            url = _append_query_params(base_url, {"limit": str(page_size)})
+            url = _append_query_params(base_url, {"limit": str(page_size), "start": str(start)})
             payload = _get_json(url)
-
-        if isinstance(payload, list):
-            all_items.extend(payload)
-            break
 
         if isinstance(payload, dict) and "results" in payload:
             batch = payload.get("results") or []
-            all_items.extend(batch)
-            next_url = payload.get("next")
-            if next_url and len(batch) > 0:
-                url = next_url
-            else:
+            if not batch:
                 break
-        else:
-            raise RuntimeError(f"Formato inesperado de respuesta Kobo: {type(payload).__name__}")
+            new_items = []
+            for it in batch:
+                rid = it.get("_id") if isinstance(it, dict) else None
+                if rid is not None:
+                    if rid in seen_ids:
+                        continue
+                    seen_ids.add(rid)
+                new_items.append(it)
+            all_items.extend(new_items)
+            print(f"      · página {page_num}: +{len(new_items)} nuevos (acumulado: {len(all_items)})")
+            next_url = payload.get("next")
+            if next_url and len(new_items) > 0:
+                url = next_url
+                continue
+            break
+
+        if isinstance(payload, list):
+            batch = payload
+            if not batch:
+                break
+
+            has_ids = any(isinstance(it, dict) and it.get("_id") is not None for it in batch)
+            if has_ids:
+                new_items = []
+                for it in batch:
+                    rid = it.get("_id") if isinstance(it, dict) else None
+                    if rid is not None:
+                        if rid in seen_ids:
+                            continue
+                        seen_ids.add(rid)
+                    new_items.append(it)
+                if not new_items:
+                    # Si el servidor ignoró 'start' y devolvió exactamente el tope page_size,
+                    # probamos una vez sin limit/start (igual que el endpoint original de Kobo).
+                    if page_num == 2 and len(batch) >= page_size:
+                        print("[AVISO] El servidor ignoró 'start'; reintentando descarga directa sin 'limit'.")
+                        direct_params = {}
+                        if fields:
+                            direct_params["fields"] = json.dumps(fields, separators=(",", ":"))
+                        direct_url = _append_query_params(base_url, direct_params) if direct_params else base_url
+                        direct_payload = _get_json(direct_url)
+                        if isinstance(direct_payload, list):
+                            for it in direct_payload:
+                                rid = it.get("_id") if isinstance(it, dict) else None
+                                if rid is not None:
+                                    if rid in seen_ids:
+                                        continue
+                                    seen_ids.add(rid)
+                                all_items.append(it)
+                            print(f"      · descarga directa completada (acumulado: {len(all_items)})")
+                    else:
+                        print(f"      · página {page_num}: sin registros nuevos. Paginación completada.")
+                    break
+                all_items.extend(new_items)
+                print(f"      · página {page_num}: +{len(new_items)} nuevos (acumulado: {len(all_items)})")
+            else:
+                all_items.extend(batch)
+                print(f"      · página {page_num}: +{len(batch)} (acumulado: {len(all_items)})")
+                if len(batch) < page_size:
+                    break
+
+            start += len(batch)
+            next_params: dict[str, str] = {"limit": str(page_size), "start": str(start)}
+            if fields:
+                next_params["fields"] = json.dumps(fields, separators=(",", ":"))
+            url = _append_query_params(base_url, next_params)
+            continue
+
+        raise RuntimeError(f"Formato inesperado de respuesta Kobo: {type(payload).__name__}")
 
     return all_items
 
