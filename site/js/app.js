@@ -254,14 +254,31 @@ function applyDailyFilters() {
   });
 
   state.dailyFiltered = rows;
-  renderDailyKpis(rows);
+  renderDailyKpis(rows, { prov, region, fen, onlyRain, q });
   renderDailyMap(rows);
   renderDailyChart(rows);
   renderDailyRegions(rows);
   renderDailyTable(rows);
 }
 
-function renderDailyKpis(rows) {
+function renderDailyKpis(rows, filters = {}) {
+  const { prov = "", region = "", fen = "", onlyRain = false, q = "" } = filters;
+  const hasFilter = Boolean(prov || region || fen || onlyRain || q);
+
+  const kpiGrid = $("dailyKpiGrid");
+  const avgCard = $("kpiAvgCard");
+  if (kpiGrid && avgCard) {
+    avgCard.classList.toggle("hidden", !hasFilter);
+    kpiGrid.classList.toggle("kpi-grid-3", !hasFilter);
+    if (hasFilter) {
+      $("kpiAvgLabel").textContent = region
+        ? `Promedio · ${region}`
+        : prov && !fen && !onlyRain && !q
+          ? `Promedio · ${prov}`
+          : "Promedio filtrado";
+    }
+  }
+
   const totalEst = store.meta.total_estaciones || store.estaciones.length;
   const reported = new Set(rows.map((r) => r.cod)).size;
   $("kpiReported").textContent = String(reported);
