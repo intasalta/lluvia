@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es-AR">
+<html lang="es-AR" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -31,12 +31,11 @@
   <link rel="stylesheet" href="assets/styles.css" />
 
   <script>
-    // Aplicar tema guardado antes de renderizar para evitar destello
+    // Modo oscuro por defecto; solo cambia a claro si el usuario lo eligió antes
     (function () {
       try {
-        const saved = localStorage.getItem("inta_theme");
-        if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
-          document.documentElement.setAttribute("data-theme", "dark");
+        if (localStorage.getItem("inta_theme") === "light") {
+          document.documentElement.removeAttribute("data-theme");
         }
       } catch (e) {}
     })();
@@ -160,7 +159,7 @@
       </div>
 
       <!-- KPIs -->
-      <div class="kpi-grid">
+      <div id="dailyKpiGrid" class="kpi-grid kpi-grid-3">
         <div class="kpi-card" style="--kpi-accent: #0284c7;">
           <div class="kpi-label">Reportaron</div>
           <div id="kpiReported" class="kpi-value">—</div>
@@ -171,8 +170,8 @@
           <div id="kpiMax" class="kpi-value">—</div>
           <div id="kpiMaxMeta" class="kpi-meta">—</div>
         </div>
-        <div class="kpi-card" style="--kpi-accent: #1d4ed8;">
-          <div class="kpi-label">Promedio filtrado</div>
+        <div id="kpiAvgCard" class="kpi-card hidden" style="--kpi-accent: #1d4ed8;">
+          <div id="kpiAvgLabel" class="kpi-label">Promedio de la selección</div>
           <div id="kpiAvg" class="kpi-value">—</div>
           <div id="kpiAvgMeta" class="kpi-meta">—</div>
         </div>
