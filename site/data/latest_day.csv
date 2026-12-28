@@ -1,33 +1,4 @@
 ﻿Fecha,Codigo,Pluviometro,Region,Departamento,Provincia,Lluvia_mm,Fenomeno,Lat,Lon
-2026-12-27,101,EEA Salta (Cerrillos),Valle de Lerma,Cerrillos,Salta,97.5,Tormentas eléctricas,-24.8965,-65.475
-2026-12-27,106,Campo Quijano,Valle de Lerma,Rosario de Lerma,Salta,54.7,Sin obs. de fenómenos,-24.9094,-65.64
-2026-12-27,107,El Carril,Valle de Lerma,Chicoana,Salta,37.2,Sin obs. de fenómenos,-25.0725,-65.4922
-2026-12-27,605,Yuto (EECT),Yungas,Ledesma,Jujuy,33.7,Tormentas eléctricas,-23.6439,-64.4717
-2026-12-27,405,Rosario de la Frontera,Sur de Salta,Rosario de la Frontera,Salta,31.0,Sin obs. de fenómenos,-25.7969,-64.9675
-2026-12-27,501,Orán,Norte,Orán,Salta,30.1,Sin obs. de fenómenos,-23.1333,-64.3333
-2026-12-27,606,L. G. San Martín,Yungas,Ledesma,Jujuy,23.3,Vientos fuertes,-23.8167,-64.7833
-2026-12-27,103,Rosario de Lerma,Valle de Lerma,Rosario de Lerma,Salta,17.5,Sin obs. de fenómenos,-24.9806,-65.5797
-2026-12-27,506,Pichanal,Norte,Orán,Salta,15.7,Sin obs. de fenómenos,-23.3183,-64.2225
-2026-12-27,201,General Güemes,Valle de Siancas,General Güemes,Salta,15.4,Sin obs. de fenómenos,-24.6667,-65.05
-2026-12-27,104,Chicoana,Valle de Lerma,Chicoana,Salta,15.3,Sin obs. de fenómenos,-25.1056,-65.5342
-2026-12-27,504,Santa Victoria Este,Chaco Salteño,Rivadavia,Salta,14.6,Vientos fuertes,-22.275,-62.7083
-2026-12-27,401,J. V. González,Anta,Anta,Salta,13.0,Sin obs. de fenómenos,-25.0833,-64.1167
-2026-12-27,202,El Bordo,Valle de Siancas,General Güemes,Salta,11.6,Vientos fuertes,-24.6683,-64.9383
-2026-12-27,609,Humahuaca,Quebrada,Humahuaca,Jujuy,10.8,Sin obs. de fenómenos,-23.2044,-65.3497
-2026-12-27,502,Tartagal,Norte,General San Martín,Salta,9.5,Sin obs. de fenómenos,-22.5167,-63.8
-2026-12-27,603,San Salvador de Jujuy,Valles Templados,Dr. Manuel Belgrano,Jujuy,5.6,Sin obs. de fenómenos,-24.1858,-65.2995
-2026-12-27,505,Rivadavia Banda Sur,Chaco Salteño,Rivadavia,Salta,3.8,Sin obs. de fenómenos,-24.1833,-62.8833
-2026-12-27,102,Coronel Moldes,Valle de Lerma,La Viña,Salta,2.6,Sin obs. de fenómenos,-25.2768,-65.4744
-2026-12-27,601,Perico,Valles Templados,El Carmen,Jujuy,2.4,Sin obs. de fenómenos,-24.3833,-65.1167
-2026-12-27,402,Las Lajitas,Anta,Anta,Salta,2.3,Sin obs. de fenómenos,-24.7267,-64.1917
-2026-12-27,304,Animaná,Valles Calchaquíes,San Carlos,Salta,0.6,Sin obs. de fenómenos,-25.925,-65.95
-2026-12-27,105,La Merced,Valle de Lerma,Cerrillos,Salta,0.0,Sin obs. de fenómenos,-24.9711,-65.4858
-2026-12-27,203,Campo Santo,Valle de Siancas,General Güemes,Salta,0.0,Sin obs. de fenómenos,-24.6961,-65.0933
-2026-12-27,301,Cafayate,Valles Calchaquíes,Cafayate,Salta,0.0,Sin obs. de fenómenos,-26.0731,-65.9761
-2026-12-27,303,Cachi,Valles Calchaquíes,Cachi,Salta,0.0,Sin obs. de fenómenos,-25.1203,-66.1653
-2026-12-27,403,Apolinario Saravia,Anta,Anta,Salta,0.0,Sin obs. de fenómenos,-24.4333,-63.9833
-2026-12-27,404,Metán,Sur de Salta,Metán,Salta,0.0,Sin obs. de fenómenos,-25.4967,-64.9722
-2026-12-27,503,Embarcación,Norte,General San Martín,Salta,0.0,Sin obs. de fenómenos,-23.21,-64.1
-2026-12-27,604,Palpalá,Valles Templados,Palpalá,Jujuy,0.0,Sin obs. de fenómenos,-24.2564,-65.2116
-2026-12-27,608,Palma Sola,Yungas,Santa Bárbara,Jujuy,0.0,Sin obs. de fenómenos,-23.9708,-64.3042
-2026-12-27,610,Tilcara,Quebrada,Tilcara,Jujuy,0.0,Sin obs. de fenómenos,-23.5778,-65.3939
+2025-03-25,wierna,Wierna,Valles de producción intensiva,La Caldera,Salta,6.0,Sin obs. de fenómenos,-24.654866,-65.400645
+2025-03-25,angostu,El Angosto,Valles de producción intensiva,La Caldera,Salta,2.0,Sin obs. de fenómenos,-24.584594,-65.361772
+2025-03-25,huertabu,La Huerta de la Abu,Valles de producción intensiva,La Caldera,Salta,1.0,Sin obs. de fenómenos,-24.613413,-65.389156
