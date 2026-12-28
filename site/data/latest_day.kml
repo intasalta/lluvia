@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Red Pluviométrica Salta - Jujuy</name>
+    <Placemark>
+      <name>EEA Salta (Cerrillos) (97.5 mm)</name>
+      <description>Pluviómetro: EEA Salta (Cerrillos) | Fecha: 2026-12-27 | Lluvia: 97.5 mm | Fenómeno: Tormentas eléctricas | Cerrillos, Salta</description>
+      <Point>
+        <coordinates>-65.475,-24.8965,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Campo Quijano (54.7 mm)</name>
+      <description>Pluviómetro: Campo Quijano | Fecha: 2026-12-27 | Lluvia: 54.7 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
+      <Point>
+        <coordinates>-65.64,-24.9094,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Carril (37.2 mm)</name>
+      <description>Pluviómetro: El Carril | Fecha: 2026-12-27 | Lluvia: 37.2 mm | Fenómeno: Sin obs. de fenómenos | Chicoana, Salta</description>
+      <Point>
+        <coordinates>-65.4922,-25.0725,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yuto (EECT) (33.7 mm)</name>
+      <description>Pluviómetro: Yuto (EECT) | Fecha: 2026-12-27 | Lluvia: 33.7 mm | Fenómeno: Tormentas eléctricas | Ledesma, Jujuy</description>
+      <Point>
+        <coordinates>-64.4717,-23.6439,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rosario de la Frontera (31.0 mm)</name>
+      <description>Pluviómetro: Rosario de la Frontera | Fecha: 2026-12-27 | Lluvia: 31.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de la Frontera, Salta</description>
+      <Point>
+        <coordinates>-64.9675,-25.7969,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Orán (30.1 mm)</name>
+      <description>Pluviómetro: Orán | Fecha: 2026-12-27 | Lluvia: 30.1 mm | Fenómeno: Sin obs. de fenómenos | Orán, Salta</description>
+      <Point>
+        <coordinates>-64.3333,-23.1333,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>L. G. San Martín (23.3 mm)</name>
+      <description>Pluviómetro: L. G. San Martín | Fecha: 2026-12-27 | Lluvia: 23.3 mm | Fenómeno: Vientos fuertes | Ledesma, Jujuy</description>
+      <Point>
+        <coordinates>-64.7833,-23.8167,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rosario de Lerma (17.5 mm)</name>
+      <description>Pluviómetro: Rosario de Lerma | Fecha: 2026-12-27 | Lluvia: 17.5 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
+      <Point>
+        <coordinates>-65.5797,-24.9806,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pichanal (15.7 mm)</name>
+      <description>Pluviómetro: Pichanal | Fecha: 2026-12-27 | Lluvia: 15.7 mm | Fenómeno: Sin obs. de fenómenos | Orán, Salta</description>
+      <Point>
+        <coordinates>-64.2225,-23.3183,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>General Güemes (15.4 mm)</name>
+      <description>Pluviómetro: General Güemes | Fecha: 2026-12-27 | Lluvia: 15.4 mm | Fenómeno: Sin obs. de fenómenos | General Güemes, Salta</description>
+      <Point>
+        <coordinates>-65.05,-24.6667,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chicoana (15.3 mm)</name>
+      <description>Pluviómetro: Chicoana | Fecha: 2026-12-27 | Lluvia: 15.3 mm | Fenómeno: Sin obs. de fenómenos | Chicoana, Salta</description>
+      <Point>
+        <coordinates>-65.5342,-25.1056,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Santa Victoria Este (14.6 mm)</name>
+      <description>Pluviómetro: Santa Victoria Este | Fecha: 2026-12-27 | Lluvia: 14.6 mm | Fenómeno: Vientos fuertes | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.7083,-22.275,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>J. V. González (13.0 mm)</name>
+      <description>Pluviómetro: J. V. González | Fecha: 2026-12-27 | Lluvia: 13.0 mm | Fenómeno: Sin obs. de fenómenos | Anta, Salta</description>
+      <Point>
+        <coordinates>-64.1167,-25.0833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Bordo (11.6 mm)</name>
+      <description>Pluviómetro: El Bordo | Fecha: 2026-12-27 | Lluvia: 11.6 mm | Fenómeno: Vientos fuertes | General Güemes, Salta</description>
+      <Point>
+        <coordinates>-64.9383,-24.6683,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Humahuaca (10.8 mm)</name>
+      <description>Pluviómetro: Humahuaca | Fecha: 2026-12-27 | Lluvia: 10.8 mm | Fenómeno: Sin obs. de fenómenos | Humahuaca, Jujuy</description>
+      <Point>
+        <coordinates>-65.3497,-23.2044,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tartagal (9.5 mm)</name>
+      <description>Pluviómetro: Tartagal | Fecha: 2026-12-27 | Lluvia: 9.5 mm | Fenómeno: Sin obs. de fenómenos | General San Martín, Salta</description>
+      <Point>
+        <coordinates>-63.8,-22.5167,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>San Salvador de Jujuy (5.6 mm)</name>
+      <description>Pluviómetro: San Salvador de Jujuy | Fecha: 2026-12-27 | Lluvia: 5.6 mm | Fenómeno: Sin obs. de fenómenos | Dr. Manuel Belgrano, Jujuy</description>
+      <Point>
+        <coordinates>-65.2995,-24.1858,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rivadavia Banda Sur (3.8 mm)</name>
+      <description>Pluviómetro: Rivadavia Banda Sur | Fecha: 2026-12-27 | Lluvia: 3.8 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.8833,-24.1833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coronel Moldes (2.6 mm)</name>
+      <description>Pluviómetro: Coronel Moldes | Fecha: 2026-12-27 | Lluvia: 2.6 mm | Fenómeno: Sin obs. de fenómenos | La Viña, Salta</description>
+      <Point>
+        <coordinates>-65.4744,-25.2768,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Perico (2.4 mm)</name>
+      <description>Pluviómetro: Perico | Fecha: 2026-12-27 | Lluvia: 2.4 mm | Fenómeno: Sin obs. de fenómenos | El Carmen, Jujuy</description>
+      <Point>
+        <coordinates>-65.1167,-24.3833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Las Lajitas (2.3 mm)</name>
+      <description>Pluviómetro: Las Lajitas | Fecha: 2026-12-27 | Lluvia: 2.3 mm | Fenómeno: Sin obs. de fenómenos | Anta, Salta</description>
+      <Point>
+        <coordinates>-64.1917,-24.7267,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Animaná (0.6 mm)</name>
+      <description>Pluviómetro: Animaná | Fecha: 2026-12-27 | Lluvia: 0.6 mm | Fenómeno: Sin obs. de fenómenos | San Carlos, Salta</description>
+      <Point>
+        <coordinates>-65.95,-25.925,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Merced (0.0 mm)</name>
+      <description>Pluviómetro: La Merced | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Cerrillos, Salta</description>
+      <Point>
+        <coordinates>-65.4858,-24.9711,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Campo Santo (0.0 mm)</name>
+      <description>Pluviómetro: Campo Santo | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | General Güemes, Salta</description>
+      <Point>
+        <coordinates>-65.0933,-24.6961,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cafayate (0.0 mm)</name>
+      <description>Pluviómetro: Cafayate | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Cafayate, Salta</description>
+      <Point>
+        <coordinates>-65.9761,-26.0731,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cachi (0.0 mm)</name>
+      <description>Pluviómetro: Cachi | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Cachi, Salta</description>
+      <Point>
+        <coordinates>-66.1653,-25.1203,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Apolinario Saravia (0.0 mm)</name>
+      <description>Pluviómetro: Apolinario Saravia | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Anta, Salta</description>
+      <Point>
+        <coordinates>-63.9833,-24.4333,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Metán (0.0 mm)</name>
+      <description>Pluviómetro: Metán | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Metán, Salta</description>
+      <Point>
+        <coordinates>-64.9722,-25.4967,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Embarcación (0.0 mm)</name>
+      <description>Pluviómetro: Embarcación | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | General San Martín, Salta</description>
+      <Point>
+        <coordinates>-64.1,-23.21,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palpalá (0.0 mm)</name>
+      <description>Pluviómetro: Palpalá | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Palpalá, Jujuy</description>
+      <Point>
+        <coordinates>-65.2116,-24.2564,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palma Sola (0.0 mm)</name>
+      <description>Pluviómetro: Palma Sola | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Santa Bárbara, Jujuy</description>
+      <Point>
+        <coordinates>-64.3042,-23.9708,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tilcara (0.0 mm)</name>
+      <description>Pluviómetro: Tilcara | Fecha: 2026-12-27 | Lluvia: 0.0 mm | Fenómeno: Sin obs. de fenómenos | Tilcara, Jujuy</description>
+      <Point>
+        <coordinates>-65.3939,-23.5778,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

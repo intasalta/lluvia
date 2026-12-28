@@ -1,0 +1,18 @@
+{
+  "name": "Red Pluviométrica Salta – Jujuy | INTA",
+  "short_name": "Lluvias INTA",
+  "description": "Monitor interactivo de precipitaciones diarias y mensuales del INTA Centro Regional Salta y Jujuy.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1f42",
+  "theme_color": "#0f2952",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "assets/logo_inta.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

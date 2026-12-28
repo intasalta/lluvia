@@ -1,0 +1,53 @@
+{
+  "titulo": "Red Pluviométrica Salta – Jujuy",
+  "subtitulo": "INTA Centro Regional Salta y Jujuy · EEA Salta",
+  "contacto": "elena.hernan@inta.gob.ar",
+  "desde": "Octubre de 2024",
+  "descripcion": [
+    "La Red Pluviométrica es una herramienta tecnológica desarrollada por el INTA Centro Regional Salta y Jujuy, cuyo objetivo es recopilar datos precisos y confiables sobre la precipitación en diversas áreas geográficas.",
+    "Estos datos son fundamentales para la gestión agrícola, la planificación territorial, la gestión de recursos hídricos y la prevención de eventos hidrometeorológicos extremos.",
+    "La Red Pluviométrica reúne el trabajo articulado y mancomunado entre INTA, productores locales y colaboradores particulares que aportan diariamente la información registrada por sus pluviómetros.",
+    "La ubicación de los pluviómetros se encuentra georreferenciada y los datos son recopilados mediante la plataforma INTA Territorios, desarrollada sobre herramientas de código abierto como Kobo Toolbox y Kobo Collect, optimizando la carga, exportación y análisis de la información.",
+    "Los datos se registran como día pluviométrico, definido como el período de 24 horas comprendido entre las 9:00 h de un día y las 9:00 h del día siguiente. La precipitación registrada a las 9:00 h corresponde a la lluvia acumulada desde las 9:00 h del día anterior.",
+    "El sistema pone a disposición de la comunidad paneles interactivos para consultar precipitaciones diarias y mensuales desde octubre de 2024 a la fecha."
+  ],
+  "equipo": [
+    { "nombre": "Lic. Inf. Hernán Elena", "unidad": "EEA Salta" },
+    { "nombre": "Obs. Met. Germán Guanca", "unidad": "EEA Salta" },
+    { "nombre": "Ing. Agr. Rafael Saldaño", "unidad": "OIT Coronel Moldes" },
+    { "nombre": "Ing. Agr. Daniela Moneta", "unidad": "AER Valle de Lerma" },
+    { "nombre": "Ing. Juan Ramón Rojas", "unidad": "AER Santa Victoria Este" },
+    { "nombre": "Ing. Agr. Daniel Lamberti", "unidad": "AER Perico" },
+    { "nombre": "Tec. Recursos Hídricos Fátima del Valle Miranda", "unidad": "AER Palma Sola" },
+    { "nombre": "Ing. Agr. Florencia Diaz", "unidad": "AER Palma Sola" },
+    { "nombre": "Ing. Agr. Héctor Diaz", "unidad": "AER J.V. Gonzalez" },
+    { "nombre": "Ing. Agr. Carlos G. Cabrera", "unidad": "AER J.V. Gonzalez" },
+    { "nombre": "Lucas Diaz", "unidad": "AER Cafayate - OIT San Carlos" },
+    { "nombre": "Med. Vet. Cristina Rosetto", "unidad": "EECT Yuto" },
+    { "nombre": "Ing. RRNN Fabian Tejerina", "unidad": "EEA Salta" },
+    { "nombre": "Tec. Agr. Carlos Arias", "unidad": "OIT General Güemes" },
+    { "nombre": "Ing. Agr. Diego Kalman", "unidad": "AER Cafayate" }
+  ],
+  "colaboradores": [
+    "Nicolás Uriburu", "Nicolás Villegas", "Matías Lanusse", "Marcela López", "Martín Amado",
+    "Agustín Sanz Navamuel", "Luis Fernández Acevedo", "Miguel A. Boasso", "Luis Zavaleta",
+    "Mario Lambrisca", "Noelia Rovedatti", "Matías Canonica", "Alejo Álvarez", "Javier Montes",
+    "Guillermo Patrón Costa", "Sebastián Mendilaharzu", "Francisco Chehda", "Jorge Robles",
+    "Gustavo Soricich", "Javier Atea", "Luis D. Elías", "Leandro Carrizo", "Daiana Núñez",
+    "Fátima González", "Santiago Villalba", "Juan Collado", "Julio Collado", "Estanislao Lara",
+    "Carlos Cruz", "Daniel Espinoza", "Fabián Álvarez", "Lucio Señoranis", "René Vallejos Rueda",
+    "Héctor Miranda", "Emanuel Arias", "Oscar Herrera", "Francisca Vacaflor", "Zaturnino Ceballos",
+    "Alcides Ceballos", "Juan Ignacio Pearson", "Pascual Erazo", "Darío Romero", "Luisa Andrada",
+    "Alejandro Ricalde", "Odorico Romero", "Lucas Campos", "Sebastián Díaz", "Carlos Sanz",
+    "Gabriel Brinder", "Gastón Vizgarra", "Diego Sulca", "Alicia Tapia", "Sergio Cassinelli",
+    "María Zamboni", "Andrés Flores", "Tomás Lienemann", "Carmen Carattoni", "Cecilia Carattoni",
+    "Tito Donoso", "Javier Aprile", "Carla Carattoni", "Cuenca Renán", "Luna Federico",
+    "Soloza Pedro", "Aparicio Cirila", "Torres Arnaldo", "Torres Mergido", "Sardina Rubén",
+    "Illesca Francisco", "Saravia Adrián", "Carabajal Jesús", "Alvarado René", "Saban Mary",
+    "Rodríguez Eleuterio", "Guzmán Durbal", "Sajama Sergio", "Miranda Dina", "Pedro Quispe",
+    "Fabiana Monasterio", "Raquel Araoz", "Raúl Álvarez", "Rafael Mendoza", "Lila Torfe",
+    "Samuel Aramayo", "Jose Maidana", "Hernan Terceros", "Maria Sulca", "Paulino Sulca",
+    "Nadia Ríos", "Matías Copa", "Marcos Aurelio Rodríguez", "Horacio Hoyo", "Alejandro Romero",
+    "Carlos Ruiz"
+  ]
+}
