@@ -3,24 +3,31 @@
   <Document>
     <name>Red Pluviométrica Salta - Jujuy</name>
     <Placemark>
-      <name>Wierna (6.0 mm)</name>
-      <description>Pluviómetro: Wierna | Fecha: 2025-03-25 | Lluvia: 6.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <name>Finca Laguna Sauzalito (24.0 mm)</name>
+      <description>Pluviómetro: Finca Laguna Sauzalito | Fecha: 2026-12-27 | Lluvia: 24.0 mm | Fenómeno: Sin obs. de fenómenos | Santa Bárbara, Jujuy</description>
       <Point>
-        <coordinates>-65.400645,-24.654866,0</coordinates>
+        <coordinates>-64.480157,-23.896693,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>El Angosto (2.0 mm)</name>
-      <description>Pluviómetro: El Angosto | Fecha: 2025-03-25 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <name>Villamontes (10.0 mm)</name>
+      <description>Pluviómetro: Villamontes | Fecha: 2026-12-27 | Lluvia: 10.0 mm | Fenómeno: Sin obs. de fenómenos | Santa Bárbara, Jujuy</description>
       <Point>
-        <coordinates>-65.361772,-24.584594,0</coordinates>
+        <coordinates>-64.402059,-24.106347,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>La Huerta de la Abu (1.0 mm)</name>
-      <description>Pluviómetro: La Huerta de la Abu | Fecha: 2025-03-25 | Lluvia: 1.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <name>Las Ceibas (5.0 mm)</name>
+      <description>Pluviómetro: Las Ceibas | Fecha: 2026-12-27 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
-        <coordinates>-65.389156,-24.613413,0</coordinates>
+        <coordinates>-65.649572,-25.012723,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Miranda (5.0 mm)</name>
+      <description>Pluviómetro: Miranda | Fecha: 2026-12-27 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Santa Bárbara, Jujuy</description>
+      <Point>
+        <coordinates>-64.307125,-23.990341,0</coordinates>
       </Point>
     </Placemark>
   </Document>
