@@ -1,4 +1,4 @@
-const CACHE_NAME = "inta-lluvias-v4";
+const CACHE_NAME = "inta-lluvias-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
