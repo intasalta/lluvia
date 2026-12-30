@@ -3,31 +3,17 @@
   <Document>
     <name>Red Pluviométrica Salta - Jujuy</name>
     <Placemark>
-      <name>Finca Laguna Sauzalito (24.0 mm)</name>
-      <description>Pluviómetro: Finca Laguna Sauzalito | Fecha: 2026-12-27 | Lluvia: 24.0 mm | Fenómeno: Sin obs. de fenómenos | Santa Bárbara, Jujuy</description>
+      <name>Santa Rita Sur (75.0 mm)</name>
+      <description>Pluviómetro: Santa Rita Sur | Fecha: 2026-12-29 | Lluvia: 75.0 mm | Fenómeno: Granizo | Chicoana, Salta</description>
       <Point>
-        <coordinates>-64.480157,-23.896693,0</coordinates>
+        <coordinates>-65.508401,-25.074174,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Villamontes (10.0 mm)</name>
-      <description>Pluviómetro: Villamontes | Fecha: 2026-12-27 | Lluvia: 10.0 mm | Fenómeno: Sin obs. de fenómenos | Santa Bárbara, Jujuy</description>
+      <name>Los Los (54.0 mm)</name>
+      <description>Pluviómetro: Los Los | Fecha: 2026-12-29 | Lluvia: 54.0 mm | Fenómeno: Granizo | Chicoana, Salta</description>
       <Point>
-        <coordinates>-64.402059,-24.106347,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Las Ceibas (5.0 mm)</name>
-      <description>Pluviómetro: Las Ceibas | Fecha: 2026-12-27 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
-      <Point>
-        <coordinates>-65.649572,-25.012723,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Miranda (5.0 mm)</name>
-      <description>Pluviómetro: Miranda | Fecha: 2026-12-27 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Santa Bárbara, Jujuy</description>
-      <Point>
-        <coordinates>-64.307125,-23.990341,0</coordinates>
+        <coordinates>-65.547584,-25.102966,0</coordinates>
       </Point>
     </Placemark>
   </Document>
