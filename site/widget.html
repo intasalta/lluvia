@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Widget · Red Pluviométrica Salta – Jujuy | INTA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    :root {
+      --idesa-red: #a30000;
+      --idesa-red-dark: #7d0000;
+      --idesa-red-bright: #c61a1a;
+      --idesa-red-soft: #fef2f2;
+      --surface: #ffffff;
+      --subtle: #f8fafc;
+      --border: #e5e7eb;
+      --text: #111827;
+      --muted: #6b7280;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .widget {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100%;
+      min-height: 430px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Encabezado rojo institucional IDESA */
+    .w-header {
+      background: linear-gradient(135deg, var(--idesa-red-dark) 0%, var(--idesa-red) 55%, var(--idesa-red-bright) 100%);
+      color: #ffffff;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-shrink: 0;
+    }
+
+    .w-logo-box {
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      background: #ffffff;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+    }
+
+    .w-logo-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .w-head-text {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .w-title {
+      margin: 0;
+      font-size: 0.85rem;
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .w-sub {
+      font-size: 0.67rem;
+      color: rgba(255, 255, 255, 0.86);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 1px;
+    }
+
+    /* Franja de fecha */
+    .w-date-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 6px 12px;
+      background: var(--idesa-red-soft);
+      border-bottom: 1px solid #fecaca;
+      font-size: 0.69rem;
+      color: var(--idesa-red-dark);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .w-live-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--idesa-red);
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+
+    /* KPIs compactos */
+    .w-kpis {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding: 9px 10px 8px;
+      flex-shrink: 0;
+    }
+
+    .w-kpi {
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 8px;
+      min-width: 0;
+    }
+
+    .w-kpi-label {
+      font-size: 0.6rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .w-kpi-value {
+      font-size: 1.05rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--idesa-red);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 1px;
+    }
+
+    .w-kpi-value.neutral {
+      color: var(--text);
+    }
+
+    .w-kpi-meta {
+      font-size: 0.64rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 1px;
+    }
+
+    .w-cov-track {
+      height: 4px;
+      border-radius: 999px;
+      background: #e5e7eb;
+      overflow: hidden;
+      margin-top: 4px;
+    }
+
+    .w-cov-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--idesa-red);
+      width: 0%;
+      transition: width 0.35s ease;
+    }
+
+    /* Mini mapa */
+    .w-map-wrap {
+      position: relative;
+      margin: 0 10px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      flex: 1;
+      min-height: 120px;
+      background: #f1f5f9;
+    }
+
+    #miniMap {
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    .w-map-legend {
+      position: absolute;
+      bottom: 5px;
+      left: 5px;
+      z-index: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 6px;
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      font-size: 0.58rem;
+      font-weight: 600;
+      color: #374151;
+      pointer-events: none;
+    }
+
+    .lg-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .lg-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .leaflet-control-attribution {
+      font-size: 7px !important;
+      padding: 0 3px !important;
+      background: rgba(255, 255, 255, 0.75) !important;
+    }
+
+    .leaflet-control-zoom a {
+      width: 22px !important;
+      height: 22px !important;
+      line-height: 22px !important;
+      font-size: 13px !important;
+    }
+
+    /* Top 3 lluvias */
+    .w-top {
+      padding: 8px 10px 6px;
+      flex-shrink: 0;
+    }
+
+    .w-top-head {
+      font-size: 0.62rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .w-top-row {
+      margin-bottom: 5px;
+    }
+
+    .w-top-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .w-top-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      font-size: 0.7rem;
+      line-height: 1.25;
+    }
+
+    .w-top-name {
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .w-top-val {
+      font-weight: 700;
+      color: var(--idesa-red);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .w-bar-track {
+      height: 4px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      margin-top: 2px;
+      overflow: hidden;
+    }
+
+    .w-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .w-empty {
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-align: center;
+      padding: 8px 0;
+    }
+
+    /* Pie y CTA */
+    .w-footer {
+      padding: 8px 10px 10px;
+      border-top: 1px solid var(--border);
+      background: var(--subtle);
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .w-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      height: 34px;
+      border-radius: 7px;
+      background: var(--idesa-red);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+
+    .w-cta:hover {
+      background: var(--idesa-red-dark);
+      transform: translateY(-1px);
+    }
+
+    .w-updated {
+      text-align: center;
+      font-size: 0.61rem;
+      color: var(--muted);
+    }
+
+    .w-loading {
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--muted);
+      z-index: 900;
+    }
+  </style>
+</head>
+<body>
+  <article class="widget" aria-label="Resumen de la Red Pluviométrica INTA">
+    <header class="w-header">
+      <div class="w-logo-box">
+        <img src="assets/logo_inta.png" alt="INTA" />
+      </div>
+      <div class="w-head-text">
+        <h1 class="w-title">Red Pluviométrica</h1>
+        <div class="w-sub">Salta – Jujuy · INTA EEA Salta</div>
+      </div>
+    </header>
+
+    <div class="w-date-strip">
+      <span><span class="w-live-dot"></span>Último dato</span>
+      <span id="wFecha">—</span>
+    </div>
+
+    <div class="w-kpis">
+      <div class="w-kpi">
+        <div class="w-kpi-label">Máxima</div>
+        <div id="wMaxVal" class="w-kpi-value">—</div>
+        <div id="wMaxEst" class="w-kpi-meta">—</div>
+      </div>
+      <div class="w-kpi">
+        <div class="w-kpi-label">Reportaron</div>
+        <div id="wRepVal" class="w-kpi-value neutral">—</div>
+        <div class="w-cov-track"><div id="wCovFill" class="w-cov-fill"></div></div>
+      </div>
+    </div>
+
+    <div class="w-map-wrap">
+      <div id="miniMap"></div>
+      <div id="wMapLoading" class="w-loading">Cargando mapa...</div>
+      <div class="w-map-legend" aria-hidden="true">
+        <span class="lg-item"><span class="lg-dot" style="background:#9ca3af"></span>0</span>
+        <span class="lg-item"><span class="lg-dot" style="background:#1d4ed8"></span>≤20</span>
+        <span class="lg-item"><span class="lg-dot" style="background:#ea580c"></span>≤50</span>
+        <span class="lg-item"><span class="lg-dot" style="background:#b91c1c"></span>+50</span>
+      </div>
+    </div>
+
+    <section class="w-top" aria-label="Mayores registros del día">
+      <div class="w-top-head">Mayores lluvias del día</div>
+      <div id="wTopList"></div>
+    </section>
+
+    <footer class="w-footer">
+      <a class="w-cta" href="https://intasalta.github.io/lluvia/" target="_blank" rel="noopener noreferrer">
+        <span>Ver monitor completo</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <div id="wUpdated" class="w-updated">—</div>
+    </footer>
+  </article>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    (function () {
+      const $ = (id) => document.getElementById(id);
+
+      function escapeHtml(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function formatDateAR(iso) {
+        if (!iso || iso.length < 10) return "—";
+        const [y, m, d] = iso.slice(0, 10).split("-");
+        return `${d}/${m}/${y}`;
+      }
+
+      function formatMm(val) {
+        return Number(val || 0).toLocaleString("es-AR", {
+          minimumFractionDigits: 1,
+          maximumFractionDigits: 1,
+        });
+      }
+
+      function rainColor(mm) {
+        if (mm > 50) return "#b91c1c";
+        if (mm > 20) return "#ea580c";
+        if (mm > 0) return "#1d4ed8";
+        return "#9ca3af";
+      }
+
+      async function fetchJson(path, bust) {
+        const res = await fetch(`${path}?v=${encodeURIComponent(bust)}`, { cache: "no-cache" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      }
+
+      async function init() {
+        try {
+          const meta = await fetchJson("data/meta.json", String(Date.now()));
+          const v = meta.data_hash || meta.updated_at_utc || "1";
+          const [estaciones, recent] = await Promise.all([
+            fetchJson("data/estaciones.json", v),
+            fetchJson("data/recent.json", v),
+          ]);
+
+          const estMap = new Map(estaciones.map((e) => [e.cod, e]));
+          const targetDate = meta.fecha_max;
+          const rows = (recent.rows || [])
+            .filter((r) => r[0] === targetDate)
+            .map((r) => {
+              const e = estMap.get(r[1]);
+              return {
+                fecha: r[0],
+                cod: r[1],
+                mm: Number(r[2]) || 0,
+                nombre: e ? e.nombre : r[1],
+                depto: e ? e.depto : "",
+                lat: e ? e.lat : null,
+                lon: e ? e.lon : null,
+              };
+            })
+            .sort((a, b) => b.mm - a.mm || a.nombre.localeCompare(b.nombre, "es"));
+
+          const totalEst = meta.total_estaciones || estaciones.length || 0;
+          const reported = new Set(rows.map((r) => r.cod)).size;
+          const pct = totalEst > 0 ? Math.min(100, Math.round((reported / totalEst) * 100)) : 0;
+
+          $("wFecha").textContent = formatDateAR(targetDate);
+          $("wRepVal").textContent = `${reported} / ${totalEst}`;
+          $("wCovFill").style.width = `${pct}%`;
+          $("wUpdated").textContent = meta.is_demo
+            ? `Vista previa · ${meta.updated_at_art || ""}`
+            : `Actualizado: ${meta.updated_at_art || "—"}`;
+
+          if (rows.length) {
+            const top1 = rows[0];
+            $("wMaxVal").textContent = `${formatMm(top1.mm)} mm`;
+            $("wMaxEst").textContent = top1.nombre;
+            $("wMaxEst").title = top1.nombre;
+          } else {
+            $("wMaxVal").textContent = "—";
+            $("wMaxEst").textContent = "Sin registros";
+          }
+
+          // Top 3
+          const top3 = rows.slice(0, 3);
+          const maxBar = top3.length && top3[0].mm > 0 ? top3[0].mm : 1;
+          $("wTopList").innerHTML = top3.length
+            ? top3
+                .map((r) => {
+                  const pctBar = r.mm > 0 ? Math.max(6, Math.round((r.mm / maxBar) * 100)) : 0;
+                  const col = rainColor(r.mm);
+                  return `
+                    <div class="w-top-row">
+                      <div class="w-top-line">
+                        <span class="w-top-name" title="${escapeHtml(r.nombre)}">${escapeHtml(r.nombre)}</span>
+                        <span class="w-top-val" style="color:${col};">${formatMm(r.mm)} mm</span>
+                      </div>
+                      <div class="w-bar-track">
+                        <div class="w-bar-fill" style="width:${pctBar}%; background:${col};"></div>
+                      </div>
+                    </div>
+                  `;
+                })
+                .join("")
+            : `<div class="w-empty">Sin registros para esta fecha</div>`;
+
+          // Mini mapa Leaflet (sin scrollWheelZoom para no trabar el scroll de IDESA)
+          const map = L.map("miniMap", {
+            center: [-24.6, -65.0],
+            zoom: 6,
+            zoomControl: true,
+            scrollWheelZoom: false,
+            dragging: true,
+          });
+
+          L.tileLayer(
+            "https://wms.ign.gob.ar/geoserver/gwc/service/tms/1.0.0/capabaseargenmap@EPSG%3A3857@png/{z}/{x}/{-y}.png",
+            { attribution: "IGN", maxZoom: 14 }
+          ).addTo(map);
+
+          const bounds = [];
+          for (const r of rows) {
+            if (r.lat === null || r.lon === null) continue;
+            const col = rainColor(r.mm);
+            const marker = L.circleMarker([r.lat, r.lon], {
+              radius: r.mm > 50 ? 6.5 : r.mm > 20 ? 5.8 : 5,
+              color: "#ffffff",
+              weight: 1.5,
+              fillColor: col,
+              fillOpacity: 0.92,
+            }).addTo(map);
+            marker.bindPopup(
+              `<div style="font-family:Inter,sans-serif;font-size:11px;line-height:1.35;">
+                 <strong>${escapeHtml(r.nombre)}</strong><br/>
+                 <span style="color:${col};font-weight:800;">${formatMm(r.mm)} mm</span>
+               </div>`,
+              { closeButton: false }
+            );
+            bounds.push([r.lat, r.lon]);
+          }
+
+          if (bounds.length) {
+            map.fitBounds(bounds, { padding: [14, 14], maxZoom: 9 });
+          }
+          $("wMapLoading").style.display = "none";
+        } catch (err) {
+          $("wMapLoading").textContent = "Sin conexión con datos";
+          $("wTopList").innerHTML = `<div class="w-empty">No se pudieron cargar los datos.</div>`;
+        }
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
