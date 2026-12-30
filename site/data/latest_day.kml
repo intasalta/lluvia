@@ -23,5 +23,33 @@
         <coordinates>-65.486123,-25.065457,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>Cabeza de Buey (7.0 mm)</name>
+      <description>Pluviómetro: Cabeza de Buey | Fecha: 2026-12-29 | Lluvia: 7.0 mm | Fenómeno: Sin obs. de fenómenos | General Güemes, Salta</description>
+      <Point>
+        <coordinates>-65.030433,-24.7927,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El bosque (2.0 mm)</name>
+      <description>Pluviómetro: El bosque | Fecha: 2026-12-29 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Cafayate, Salta</description>
+      <Point>
+        <coordinates>-65.943731,-26.065303,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>INTA AER Cafayate (2.0 mm)</name>
+      <description>Pluviómetro: INTA AER Cafayate | Fecha: 2026-12-29 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Cafayate, Salta</description>
+      <Point>
+        <coordinates>-65.975063,-26.068716,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Obs. San Lorenzo (1.0 mm)</name>
+      <description>Pluviómetro: Obs. San Lorenzo | Fecha: 2026-12-29 | Lluvia: 1.0 mm | Fenómeno: Sin obs. de fenómenos | Capital, Salta</description>
+      <Point>
+        <coordinates>-65.485445,-24.743687,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>
