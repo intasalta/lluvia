@@ -21,7 +21,7 @@ export const FENOMENO_LABELS = {
 
 export const FENOMENO_SHORT = {
   "": "—",
-  viento: "Viento",
+  viento: "Viento fuerte",
   granizo: "Granizo",
   tormenta: "Tormenta",
 };

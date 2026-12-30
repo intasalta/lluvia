@@ -311,8 +311,8 @@ function renderDailyKpis(rows, filters = {}) {
   $("kpiFen").textContent = String(totalFen);
   const parts = [];
   if (fenCount.granizo) parts.push(`${fenCount.granizo} granizo`);
-  if (fenCount.tormenta) parts.push(`${fenCount.tormenta} tormenta`);
-  if (fenCount.viento) parts.push(`${fenCount.viento} viento`);
+  if (fenCount.tormenta) parts.push(`${fenCount.tormenta} ${fenCount.tormenta === 1 ? "tormenta" : "tormentas"}`);
+  if (fenCount.viento) parts.push(`${fenCount.viento} ${fenCount.viento === 1 ? "viento fuerte" : "vientos fuertes"}`);
   $("kpiFenMeta").textContent = parts.length ? parts.join(" · ") : "Sin obs. de fenómenos";
 }
 
