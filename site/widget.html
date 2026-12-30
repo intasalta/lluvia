@@ -285,10 +285,18 @@
     .w-top-line {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 6px;
       font-size: 0.7rem;
       line-height: 1.25;
+    }
+
+    .w-top-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      min-width: 0;
+      flex: 1;
     }
 
     .w-top-name {
@@ -297,6 +305,62 @@
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+    }
+
+    .w-fen-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 15px;
+      padding: 0 4px;
+      border-radius: 999px;
+      font-size: 0.58rem;
+      font-weight: 700;
+      line-height: 1;
+      flex-shrink: 0;
+      border: 1px solid transparent;
+      cursor: help;
+    }
+
+    .w-fen-granizo {
+      background: #fee2e2;
+      color: #991b1b;
+      border-color: #fecaca;
+    }
+
+    .w-fen-tormenta {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fde68a;
+    }
+
+    .w-fen-viento {
+      background: #dbeafe;
+      color: #1e40af;
+      border-color: #bfdbfe;
+    }
+
+    .w-top-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2px 6px;
+      margin-bottom: 5px;
+    }
+
+    .w-top-head-row .w-top-head {
+      margin-bottom: 0;
+    }
+
+    .w-fen-legend {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.57rem;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
     }
 
     .w-top-val {
@@ -422,7 +486,10 @@
     </div>
 
     <section class="w-top" aria-label="Mayores registros del día">
-      <div class="w-top-head">Mayores lluvias del día</div>
+      <div class="w-top-head-row">
+        <div class="w-top-head">Mayores lluvias</div>
+        <div id="wFenLegend" class="w-fen-legend"></div>
+      </div>
       <div id="wTopList"></div>
     </section>
 
@@ -462,6 +529,18 @@
         });
       }
 
+      const FENOMENOS = {
+        granizo: { icon: "❄", short: "Granizo", label: "Granizo", cls: "w-fen-granizo" },
+        tormenta: { icon: "⚡", short: "Tormenta", label: "Tormentas eléctricas", cls: "w-fen-tormenta" },
+        viento: { icon: "〰", short: "Viento", label: "Vientos fuertes", cls: "w-fen-viento" },
+      };
+
+      function fenBadgeHtml(fen) {
+        const meta = FENOMENOS[fen];
+        if (!meta) return "";
+        return `<span class="w-fen-pill ${meta.cls}" title="${escapeHtml(meta.label)}" aria-label="${escapeHtml(meta.label)}">${meta.icon}</span>`;
+      }
+
       function rainColor(mm) {
         if (mm > 50) return "#b91c1c";
         if (mm > 20) return "#ea580c";
@@ -490,10 +569,12 @@
             .filter((r) => r[0] === targetDate)
             .map((r) => {
               const e = estMap.get(r[1]);
+              const rawFen = String(r[3] || "").trim().toLowerCase();
               return {
                 fecha: r[0],
                 cod: r[1],
                 mm: Number(r[2]) || 0,
+                fen: FENOMENOS[rawFen] ? rawFen : "",
                 nombre: e ? e.nombre : r[1],
                 depto: e ? e.depto : "",
                 lat: e ? e.lat : null,
@@ -515,9 +596,10 @@
 
           if (rows.length) {
             const top1 = rows[0];
+            const fenMeta = FENOMENOS[top1.fen];
             $("wMaxVal").textContent = `${formatMm(top1.mm)} mm`;
-            $("wMaxEst").textContent = top1.nombre;
-            $("wMaxEst").title = top1.nombre;
+            $("wMaxEst").textContent = fenMeta ? `${top1.nombre} · ${fenMeta.short}` : top1.nombre;
+            $("wMaxEst").title = fenMeta ? `${top1.nombre} (${fenMeta.label})` : top1.nombre;
           } else {
             $("wMaxVal").textContent = "—";
             $("wMaxEst").textContent = "Sin registros";
@@ -525,6 +607,11 @@
 
           // Top 3
           const top3 = rows.slice(0, 3);
+          const fenPresent = [...new Set(top3.map((r) => r.fen).filter(Boolean))];
+          $("wFenLegend").innerHTML = fenPresent
+            .map((f) => `<span title="${escapeHtml(FENOMENOS[f].label)}">${FENOMENOS[f].icon} ${escapeHtml(FENOMENOS[f].short)}</span>`)
+            .join(" · ");
+
           const maxBar = top3.length && top3[0].mm > 0 ? top3[0].mm : 1;
           $("wTopList").innerHTML = top3.length
             ? top3
@@ -534,7 +621,10 @@
                   return `
                     <div class="w-top-row">
                       <div class="w-top-line">
-                        <span class="w-top-name" title="${escapeHtml(r.nombre)}">${escapeHtml(r.nombre)}</span>
+                        <span class="w-top-name-wrap">
+                          <span class="w-top-name" title="${escapeHtml(r.nombre)}">${escapeHtml(r.nombre)}</span>
+                          ${fenBadgeHtml(r.fen)}
+                        </span>
                         <span class="w-top-val" style="color:${col};">${formatMm(r.mm)} mm</span>
                       </div>
                       <div class="w-bar-track">
@@ -571,10 +661,14 @@
               fillColor: col,
               fillOpacity: 0.92,
             }).addTo(map);
+            const fenMeta = FENOMENOS[r.fen];
+            const fenLine = fenMeta
+              ? `<br/><span style="color:#475569;">${fenMeta.icon} ${escapeHtml(fenMeta.label)}</span>`
+              : "";
             marker.bindPopup(
               `<div style="font-family:Inter,sans-serif;font-size:11px;line-height:1.35;">
                  <strong>${escapeHtml(r.nombre)}</strong><br/>
-                 <span style="color:${col};font-weight:800;">${formatMm(r.mm)} mm</span>
+                 <span style="color:${col};font-weight:800;">${formatMm(r.mm)} mm</span>${fenLine}
                </div>`,
               { closeButton: false }
             );
