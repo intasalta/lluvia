@@ -17,6 +17,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>El Naranjo - Chicoana (32.0 mm)</name>
+      <description>Pluviómetro: El Naranjo - Chicoana | Fecha: 2026-12-29 | Lluvia: 32.0 mm | Fenómeno: Vientos fuertes | Chicoana, Salta</description>
+      <Point>
+        <coordinates>-65.515391,-25.132822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Granja Rosada (20.0 mm)</name>
       <description>Pluviómetro: Granja Rosada | Fecha: 2026-12-29 | Lluvia: 20.0 mm | Fenómeno: Vientos fuertes | Chicoana, Salta</description>
       <Point>
