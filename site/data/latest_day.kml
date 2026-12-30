@@ -38,6 +38,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>AER INTA Perico (2.0 mm)</name>
+      <description>Pluviómetro: AER INTA Perico | Fecha: 2026-12-29 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | El Carmen, Jujuy</description>
+      <Point>
+        <coordinates>-65.147832,-24.386494,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El bosque (2.0 mm)</name>
       <description>Pluviómetro: El bosque | Fecha: 2026-12-29 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Cafayate, Salta</description>
       <Point>
