@@ -171,6 +171,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>La Frutilla (5.0 mm)</name>
+      <description>Pluviómetro: La Frutilla | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <Point>
+        <coordinates>-65.40402,-24.701576,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Orco Huasi (5.0 mm)</name>
       <description>Pluviómetro: Orco Huasi | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
       <Point>
@@ -203,6 +210,13 @@
       <description>Pluviómetro: Alto La Viña | Fecha: 2026-12-30 | Lluvia: 3.0 mm | Fenómeno: Vientos fuertes | Dr. Manuel Belgrano, Jujuy</description>
       <Point>
         <coordinates>-65.264778,-24.170677,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Las Ceibas (3.0 mm)</name>
+      <description>Pluviómetro: Las Ceibas | Fecha: 2026-12-30 | Lluvia: 3.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
+      <Point>
+        <coordinates>-65.649572,-25.012723,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
