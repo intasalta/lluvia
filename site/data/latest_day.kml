@@ -94,10 +94,45 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Las Cuevas (8.0 mm)</name>
+      <description>Pluviómetro: Las Cuevas | Fecha: 2026-12-30 | Lluvia: 8.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
+      <Point>
+        <coordinates>-66.022761,-24.353838,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Wierna (7.0 mm)</name>
+      <description>Pluviómetro: Wierna | Fecha: 2026-12-30 | Lluvia: 7.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <Point>
+        <coordinates>-65.400645,-24.654866,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Santa Apolonia (6.0 mm)</name>
       <description>Pluviómetro: Santa Apolonia | Fecha: 2026-12-30 | Lluvia: 6.0 mm | Fenómeno: Sin obs. de fenómenos | Cerrillos, Salta</description>
       <Point>
         <coordinates>-65.488686,-24.923925,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Barrio Miguel Ortiz (5.0 mm)</name>
+      <description>Pluviómetro: Barrio Miguel Ortiz | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Capital, Salta</description>
+      <Point>
+        <coordinates>-65.41112,-24.75741,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Huerta de la Abu (5.0 mm)</name>
+      <description>Pluviómetro: La Huerta de la Abu | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <Point>
+        <coordinates>-65.389156,-24.613413,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Orco Huasi (5.0 mm)</name>
+      <description>Pluviómetro: Orco Huasi | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <Point>
+        <coordinates>-65.376658,-24.609886,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -115,10 +150,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>El Angosto (4.0 mm)</name>
+      <description>Pluviómetro: El Angosto | Fecha: 2026-12-30 | Lluvia: 4.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <Point>
+        <coordinates>-65.361772,-24.584594,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Alto La Viña (3.0 mm)</name>
       <description>Pluviómetro: Alto La Viña | Fecha: 2026-12-30 | Lluvia: 3.0 mm | Fenómeno: Vientos fuertes | Dr. Manuel Belgrano, Jujuy</description>
       <Point>
         <coordinates>-65.264778,-24.170677,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Capillas - Mesadas (2.0 mm)</name>
+      <description>Pluviómetro: Capillas - Mesadas | Fecha: 2026-12-30 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
+      <Point>
+        <coordinates>-66.030307,-24.628931,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
