@@ -3,66 +3,31 @@
   <Document>
     <name>Red Pluviométrica Salta - Jujuy</name>
     <Placemark>
-      <name>Santa Rita Sur (75.0 mm)</name>
-      <description>Pluviómetro: Santa Rita Sur | Fecha: 2026-12-29 | Lluvia: 75.0 mm | Fenómeno: Granizo | Chicoana, Salta</description>
+      <name>El Encón (21.0 mm)</name>
+      <description>Pluviómetro: El Encón | Fecha: 2026-12-30 | Lluvia: 21.0 mm | Fenómeno: Granizo | Capital, Salta</description>
       <Point>
-        <coordinates>-65.508401,-25.074174,0</coordinates>
+        <coordinates>-65.551157,-24.857235,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Los Los (54.0 mm)</name>
-      <description>Pluviómetro: Los Los | Fecha: 2026-12-29 | Lluvia: 54.0 mm | Fenómeno: Granizo | Chicoana, Salta</description>
+      <name>Santa Apolonia (6.0 mm)</name>
+      <description>Pluviómetro: Santa Apolonia | Fecha: 2026-12-30 | Lluvia: 6.0 mm | Fenómeno: Sin obs. de fenómenos | Cerrillos, Salta</description>
       <Point>
-        <coordinates>-65.547584,-25.102966,0</coordinates>
+        <coordinates>-65.488686,-24.923925,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>El Naranjo - Chicoana (32.0 mm)</name>
-      <description>Pluviómetro: El Naranjo - Chicoana | Fecha: 2026-12-29 | Lluvia: 32.0 mm | Fenómeno: Vientos fuertes | Chicoana, Salta</description>
+      <name>La Joaquina (2.0 mm)</name>
+      <description>Pluviómetro: La Joaquina | Fecha: 2026-12-30 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
-        <coordinates>-65.515391,-25.132822,0</coordinates>
+        <coordinates>-65.568833,-24.971025,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Granja Rosada (20.0 mm)</name>
-      <description>Pluviómetro: Granja Rosada | Fecha: 2026-12-29 | Lluvia: 20.0 mm | Fenómeno: Vientos fuertes | Chicoana, Salta</description>
+      <name>Finca Quijano (2.0 mm)</name>
+      <description>Pluviómetro: Finca Quijano | Fecha: 2026-12-30 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
-        <coordinates>-65.486123,-25.065457,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Cabeza de Buey (7.0 mm)</name>
-      <description>Pluviómetro: Cabeza de Buey | Fecha: 2026-12-29 | Lluvia: 7.0 mm | Fenómeno: Sin obs. de fenómenos | General Güemes, Salta</description>
-      <Point>
-        <coordinates>-65.030433,-24.7927,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>AER INTA Perico (2.0 mm)</name>
-      <description>Pluviómetro: AER INTA Perico | Fecha: 2026-12-29 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | El Carmen, Jujuy</description>
-      <Point>
-        <coordinates>-65.147832,-24.386494,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>El bosque (2.0 mm)</name>
-      <description>Pluviómetro: El bosque | Fecha: 2026-12-29 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Cafayate, Salta</description>
-      <Point>
-        <coordinates>-65.943731,-26.065303,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>INTA AER Cafayate (2.0 mm)</name>
-      <description>Pluviómetro: INTA AER Cafayate | Fecha: 2026-12-29 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Cafayate, Salta</description>
-      <Point>
-        <coordinates>-65.975063,-26.068716,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Obs. San Lorenzo (1.0 mm)</name>
-      <description>Pluviómetro: Obs. San Lorenzo | Fecha: 2026-12-29 | Lluvia: 1.0 mm | Fenómeno: Sin obs. de fenómenos | Capital, Salta</description>
-      <Point>
-        <coordinates>-65.485445,-24.743687,0</coordinates>
+        <coordinates>-65.606375,-24.927083,0</coordinates>
       </Point>
     </Placemark>
   </Document>
