@@ -3,6 +3,13 @@
   <Document>
     <name>Red Pluviométrica Salta - Jujuy</name>
     <Placemark>
+      <name>Mision La Paz (66.0 mm)</name>
+      <description>Pluviómetro: Mision La Paz | Fecha: 2026-12-30 | Lluvia: 66.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.516435,-22.382812,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Quebracho (60.0 mm)</name>
       <description>Pluviómetro: El Quebracho | Fecha: 2026-12-30 | Lluvia: 60.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
