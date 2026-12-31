@@ -1,5 +1,6 @@
 ﻿Fecha,Codigo,Pluviometro,Region,Departamento,Provincia,Lluvia_mm,Fenomeno,Lat,Lon
 2026-12-30,elquebra,El Quebracho,Chaco silvo-ganadero,Rivadavia,Salta,60.0,Sin obs. de fenómenos,-22.542014,-62.37173
+2026-12-30,comvert,Com. Las Verientes,Chaco silvo-ganadero,Rivadavia,Salta,55.0,Sin obs. de fenómenos,-22.479806,-62.391685
 2026-12-30,elbordo,El Bordo,Chaco silvo-ganadero,Rivadavia,Salta,52.0,Sin obs. de fenómenos,-22.454148,-62.49021
 2026-12-30,elparaiso,El Paraíso,Chaco silvo-ganadero,Rivadavia,Salta,50.0,Sin obs. de fenómenos,-22.325145,-62.587618
 2026-12-30,virgencar,Virgen del Carmen,Chaco silvo-ganadero,Rivadavia,Salta,50.0,Sin obs. de fenómenos,-22.042404,-63.030448
@@ -8,6 +9,7 @@
 2026-12-30,altosie,Alto de la Sierra,Chaco silvo-ganadero,Rivadavia,Salta,45.0,Sin obs. de fenómenos,-22.742986,-62.498435
 2026-12-30,elpalmar,El Palmar,Chaco silvo-ganadero,Rivadavia,Salta,42.0,Sin obs. de fenómenos,-22.267394,-62.994902
 2026-12-30,santaviceste,Santa Victoria Este,Chaco silvo-ganadero,Rivadavia,Salta,40.0,Sin obs. de fenómenos,-22.271529,-62.710221
+2026-12-30,fliarojas,Rojas,Chaco silvo-ganadero,Rivadavia,Salta,38.0,Sin obs. de fenómenos,-22.111841,-63.06872
 2026-12-30,pozoyegua,Pozo La Yegua,Chaco silvo-ganadero,Rivadavia,Salta,32.0,Sin obs. de fenómenos,-22.514962,-62.45829
 2026-12-30,comcru,Com. El Cruce,Chaco silvo-ganadero,Rivadavia,Salta,28.0,Sin obs. de fenómenos,-22.134202,-62.883381
 2026-12-30,campola,Campo Largo,Chaco silvo-ganadero,Rivadavia,Salta,27.0,Sin obs. de fenómenos,-22.553894,-62.513584
@@ -19,6 +21,7 @@
 2026-12-30,desemboque,El Desemboque,Chaco silvo-ganadero,Rivadavia,Salta,15.0,Sin obs. de fenómenos,-22.804757,-62.941977
 2026-12-30,losnogales,Los Nogales,Valles de producción intensiva,Cerrillos,Salta,13.0,Granizo,-24.894545,-65.515151
 2026-12-30,lascuevas,Las Cuevas,Valles y Bolsones con oasis de riego y ganaderia menor,Rosario de Lerma,Salta,8.0,Sin obs. de fenómenos,-24.353838,-66.022761
+2026-12-30,palmitas,Las Palmitas,Chaco silvo-ganadero,Rivadavia,Salta,7.0,Sin obs. de fenómenos,-22.903215,-62.494961
 2026-12-30,wierna,Wierna,Valles de producción intensiva,La Caldera,Salta,7.0,Sin obs. de fenómenos,-24.654866,-65.400645
 2026-12-30,apolonia,Santa Apolonia,Valles de producción intensiva,Cerrillos,Salta,6.0,Sin obs. de fenómenos,-24.923925,-65.488686
 2026-12-30,bamiguelo,Barrio Miguel Ortiz,Valles de producción intensiva,Capital,Salta,5.0,Sin obs. de fenómenos,-24.75741,-65.41112

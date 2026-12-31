@@ -10,6 +10,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Com. Las Verientes (55.0 mm)</name>
+      <description>Pluviómetro: Com. Las Verientes | Fecha: 2026-12-30 | Lluvia: 55.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.391685,-22.479806,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Bordo (52.0 mm)</name>
       <description>Pluviómetro: El Bordo | Fecha: 2026-12-30 | Lluvia: 52.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
@@ -63,6 +70,13 @@
       <description>Pluviómetro: Santa Victoria Este | Fecha: 2026-12-30 | Lluvia: 40.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
         <coordinates>-62.710221,-22.271529,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rojas (38.0 mm)</name>
+      <description>Pluviómetro: Rojas | Fecha: 2026-12-30 | Lluvia: 38.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-63.06872,-22.111841,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -140,6 +154,13 @@
       <description>Pluviómetro: Las Cuevas | Fecha: 2026-12-30 | Lluvia: 8.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
         <coordinates>-66.022761,-24.353838,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Las Palmitas (7.0 mm)</name>
+      <description>Pluviómetro: Las Palmitas | Fecha: 2026-12-30 | Lluvia: 7.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.494961,-22.903215,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
