@@ -24,6 +24,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>La Gusacha (48.0 mm)</name>
+      <description>Pluviómetro: La Gusacha | Fecha: 2026-12-30 | Lluvia: 48.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.638115,-22.669018,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Quirquincho (46.0 mm)</name>
       <description>Pluviómetro: El Quirquincho | Fecha: 2026-12-30 | Lluvia: 46.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
@@ -105,6 +112,13 @@
       <description>Pluviómetro: La Esperanza | Fecha: 2026-12-30 | Lluvia: 20.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
         <coordinates>-62.962971,-22.08612,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Desemboque (15.0 mm)</name>
+      <description>Pluviómetro: El Desemboque | Fecha: 2026-12-30 | Lluvia: 15.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.941977,-22.804757,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
