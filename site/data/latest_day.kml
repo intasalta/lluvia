@@ -3,6 +3,13 @@
   <Document>
     <name>Red Pluviométrica Salta - Jujuy</name>
     <Placemark>
+      <name>El Bordo (52.0 mm)</name>
+      <description>Pluviómetro: El Bordo | Fecha: 2026-12-30 | Lluvia: 52.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.49021,-22.454148,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Paraíso (50.0 mm)</name>
       <description>Pluviómetro: El Paraíso | Fecha: 2026-12-30 | Lluvia: 50.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
@@ -45,10 +52,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Pozo La Yegua (32.0 mm)</name>
+      <description>Pluviómetro: Pozo La Yegua | Fecha: 2026-12-30 | Lluvia: 32.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.45829,-22.514962,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Com. El Cruce (28.0 mm)</name>
       <description>Pluviómetro: Com. El Cruce | Fecha: 2026-12-30 | Lluvia: 28.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
         <coordinates>-62.883381,-22.134202,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Campo Largo (27.0 mm)</name>
+      <description>Pluviómetro: Campo Largo | Fecha: 2026-12-30 | Lluvia: 27.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.513584,-22.553894,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
