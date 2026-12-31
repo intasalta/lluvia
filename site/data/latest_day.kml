@@ -3,10 +3,87 @@
   <Document>
     <name>Red Pluviométrica Salta - Jujuy</name>
     <Placemark>
+      <name>El Paraíso (50.0 mm)</name>
+      <description>Pluviómetro: El Paraíso | Fecha: 2026-12-30 | Lluvia: 50.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.587618,-22.325145,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Virgen del Carmen (50.0 mm)</name>
+      <description>Pluviómetro: Virgen del Carmen | Fecha: 2026-12-30 | Lluvia: 50.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-63.030448,-22.042404,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Quirquincho (46.0 mm)</name>
+      <description>Pluviómetro: El Quirquincho | Fecha: 2026-12-30 | Lluvia: 46.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.800439,-22.839748,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alto de la Sierra (45.0 mm)</name>
+      <description>Pluviómetro: Alto de la Sierra | Fecha: 2026-12-30 | Lluvia: 45.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.498435,-22.742986,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Palmar (42.0 mm)</name>
+      <description>Pluviómetro: El Palmar | Fecha: 2026-12-30 | Lluvia: 42.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.994902,-22.267394,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Santa Victoria Este (40.0 mm)</name>
+      <description>Pluviómetro: Santa Victoria Este | Fecha: 2026-12-30 | Lluvia: 40.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.710221,-22.271529,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Com. El Cruce (28.0 mm)</name>
+      <description>Pluviómetro: Com. El Cruce | Fecha: 2026-12-30 | Lluvia: 28.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.883381,-22.134202,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Media Luna (25.0 mm)</name>
+      <description>Pluviómetro: La Media Luna | Fecha: 2026-12-30 | Lluvia: 25.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.916105,-22.16616,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Pin Pin (24.0 mm)</name>
+      <description>Pluviómetro: El Pin Pin | Fecha: 2026-12-30 | Lluvia: 24.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.796677,-22.477582,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Encón (21.0 mm)</name>
       <description>Pluviómetro: El Encón | Fecha: 2026-12-30 | Lluvia: 21.0 mm | Fenómeno: Granizo | Capital, Salta</description>
       <Point>
         <coordinates>-65.551157,-24.857235,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Esperanza (20.0 mm)</name>
+      <description>Pluviómetro: La Esperanza | Fecha: 2026-12-30 | Lluvia: 20.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.962971,-22.08612,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Los Nogales (13.0 mm)</name>
+      <description>Pluviómetro: Los Nogales | Fecha: 2026-12-30 | Lluvia: 13.0 mm | Fenómeno: Granizo | Cerrillos, Salta</description>
+      <Point>
+        <coordinates>-65.515151,-24.894545,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -21,6 +98,20 @@
       <description>Pluviómetro: Santa Rita Sur | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Chicoana, Salta</description>
       <Point>
         <coordinates>-65.508401,-25.074174,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>San Lorenzo Chico (5.0 mm)</name>
+      <description>Pluviómetro: San Lorenzo Chico | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Capital, Salta</description>
+      <Point>
+        <coordinates>-65.478344,-24.806365,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alto La Viña (3.0 mm)</name>
+      <description>Pluviómetro: Alto La Viña | Fecha: 2026-12-30 | Lluvia: 3.0 mm | Fenómeno: Vientos fuertes | Dr. Manuel Belgrano, Jujuy</description>
+      <Point>
+        <coordinates>-65.264778,-24.170677,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
