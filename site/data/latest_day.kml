@@ -17,6 +17,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Santa Rita Sur (5.0 mm)</name>
+      <description>Pluviómetro: Santa Rita Sur | Fecha: 2026-12-30 | Lluvia: 5.0 mm | Fenómeno: Sin obs. de fenómenos | Chicoana, Salta</description>
+      <Point>
+        <coordinates>-65.508401,-25.074174,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>La Joaquina (2.0 mm)</name>
       <description>Pluviómetro: La Joaquina | Fecha: 2026-12-30 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
@@ -28,6 +35,13 @@
       <description>Pluviómetro: Finca Quijano | Fecha: 2026-12-30 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
         <coordinates>-65.606375,-24.927083,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>San Antonio (1.0 mm)</name>
+      <description>Pluviómetro: San Antonio | Fecha: 2026-12-30 | Lluvia: 1.0 mm | Fenómeno: Sin obs. de fenómenos | La Viña, Salta</description>
+      <Point>
+        <coordinates>-65.567392,-25.47259,0</coordinates>
       </Point>
     </Placemark>
   </Document>
