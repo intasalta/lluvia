@@ -3,6 +3,13 @@
   <Document>
     <name>Red Pluviométrica Salta - Jujuy</name>
     <Placemark>
+      <name>El Quebracho (60.0 mm)</name>
+      <description>Pluviómetro: El Quebracho | Fecha: 2026-12-30 | Lluvia: 60.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.37173,-22.542014,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Bordo (52.0 mm)</name>
       <description>Pluviómetro: El Bordo | Fecha: 2026-12-30 | Lluvia: 52.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
