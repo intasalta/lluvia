@@ -59,6 +59,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Com. Santa Maria (24.0 mm)</name>
+      <description>Pluviómetro: Com. Santa Maria | Fecha: 2026-12-30 | Lluvia: 24.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.808884,-22.160125,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Pin Pin (24.0 mm)</name>
       <description>Pluviómetro: El Pin Pin | Fecha: 2026-12-30 | Lluvia: 24.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
