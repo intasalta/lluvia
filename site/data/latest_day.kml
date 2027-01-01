@@ -115,6 +115,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Com. San Luis (24.0 mm)</name>
+      <description>Pluviómetro: Com. San Luis | Fecha: 2026-12-30 | Lluvia: 24.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.653275,-22.261381,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Com. Santa Maria (24.0 mm)</name>
       <description>Pluviómetro: Com. Santa Maria | Fecha: 2026-12-30 | Lluvia: 24.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
@@ -140,6 +147,13 @@
       <description>Pluviómetro: La Esperanza | Fecha: 2026-12-30 | Lluvia: 20.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
       <Point>
         <coordinates>-62.962971,-22.08612,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Puntana (17.0 mm)</name>
+      <description>Pluviómetro: La Puntana | Fecha: 2026-12-30 | Lluvia: 17.0 mm | Fenómeno: Sin obs. de fenómenos | Rivadavia, Salta</description>
+      <Point>
+        <coordinates>-62.830203,-22.018186,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
