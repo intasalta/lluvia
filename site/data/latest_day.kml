@@ -17,6 +17,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Finca Quijano (2.0 mm)</name>
+      <description>Pluviómetro: Finca Quijano | Fecha: 2027-01-01 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
+      <Point>
+        <coordinates>-65.606375,-24.927083,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Carmen (1.0 mm)</name>
+      <description>Pluviómetro: El Carmen | Fecha: 2027-01-01 | Lluvia: 1.0 mm | Fenómeno: Sin obs. de fenómenos | El Carmen, Jujuy</description>
+      <Point>
+        <coordinates>-65.240711,-24.393152,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Ovejería (1.0 mm)</name>
       <description>Pluviómetro: Ovejería | Fecha: 2027-01-01 | Lluvia: 1.0 mm | Fenómeno: Sin obs. de fenómenos | El Carmen, Jujuy</description>
       <Point>
