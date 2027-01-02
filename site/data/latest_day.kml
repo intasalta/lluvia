@@ -17,6 +17,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Obs. San Lorenzo (3.0 mm)</name>
+      <description>Pluviómetro: Obs. San Lorenzo | Fecha: 2027-01-01 | Lluvia: 3.0 mm | Fenómeno: Sin obs. de fenómenos | Capital, Salta</description>
+      <Point>
+        <coordinates>-65.485445,-24.743687,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Finca Quijano (2.0 mm)</name>
       <description>Pluviómetro: Finca Quijano | Fecha: 2027-01-01 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
