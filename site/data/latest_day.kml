@@ -24,6 +24,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>El Angosto (2.0 mm)</name>
+      <description>Pluviómetro: El Angosto | Fecha: 2027-01-01 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | La Caldera, Salta</description>
+      <Point>
+        <coordinates>-65.361772,-24.584594,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Finca Quijano (2.0 mm)</name>
       <description>Pluviómetro: Finca Quijano | Fecha: 2027-01-01 | Lluvia: 2.0 mm | Fenómeno: Sin obs. de fenómenos | Rosario de Lerma, Salta</description>
       <Point>
